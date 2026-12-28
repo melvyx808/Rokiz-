@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#080b12">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="ROKIZ">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+  <title>ROKIZ AI</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand"><div class="logo">R</div><div><b>ROKIZ</b><small>PERSONAL AI</small></div></div>
+      <div class="status"><i></i> DEMO MODE</div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="eyewrap"><div class="eye"><div class="iris"><div class="pupil"></div><span class="shine"></span></div></div></div>
+        <p class="eyebrow">YOUR PERSONAL ASSISTANT</p>
+        <h1>Привіт. Я <span>ROKIZ</span>.</h1>
+        <p class="sub">Твій персональний AI-помічник. Напиши повідомлення або скористайся голосом.</p>
+      </section>
+
+      <section class="chat-card">
+        <div class="chat-head"><div><b>Діалог</b><small>Локальний деморежим</small></div><button id="clear" class="icon-btn" aria-label="Очистити чат">↻</button></div>
+        <div id="messages" class="messages">
+          <div class="msg bot"><div class="avatar">R</div><div class="bubble">Система готова. Поки що я працюю в деморежимі — підключення справжнього AI додамо через захищений сервер.</div></div>
+        </div>
+        <div class="composer">
+          <textarea id="prompt" rows="1" placeholder="Напиши ROKIZ..."></textarea>
+          <button id="mic" class="round-btn secondary" aria-label="Голосове введення">🎙</button>
+          <button id="send" class="round-btn primary" aria-label="Надіслати">➤</button>
+        </div>
+        <p id="voiceStatus" class="hint">Голосове введення залежить від підтримки Safari та дозволу мікрофона.</p>
+      </section>
+
+      <section class="studio">
+        <div class="section-title"><div><p class="eyebrow">CREATIVE LAB</p><h2>Creative Studio</h2></div><span class="soon">PREVIEW</span></div>
+        <div class="tiles">
+          <button class="tile" data-tool="Зображення"><span>✦</span><b>Зображення</b><small>AI image generation</small></button>
+          <button class="tile" data-tool="Відео"><span>▶</span><b>Відео</b><small>AI video creation</small></button>
+          <button class="tile" data-tool="Аудіо"><span>♫</span><b>Аудіо</b><small>Voice & sound</small></button>
+          <button class="tile" data-tool="Монтаж"><span>⌁</span><b>Монтаж</b><small>Media editing</small></button>
+        </div>
+        <div id="toolNotice" class="notice">Це попередній інтерфейс. Генерація медіа запрацює після підключення захищеного AI-сервера.</div>
+      </section>
+    </main>
+    <footer>ROKIZ AI <span>•</span> BUILT FOR YOUR IDEAS</footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
